@@ -1,5 +1,7 @@
 # Render recovery plan — 2026-10-13
 
+The [current deployment status](DEPLOYMENT_STATUS.md) records the verified service settings and startup blocker as of 2 December 2026. This page preserves the original recovery plan.
+
 ## Verified observation
 
 The connected `borza-api` service (`srv-d9k9hp3m8hqs73bvshb0`) tracks `flegardev/Borza` main. Its last three deployments failed during build. Readiness requests time out. Historical build logs were unavailable through the connector, so the exact build exception remains unverified.
