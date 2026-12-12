@@ -679,7 +679,9 @@ test.describe("Borza Academy required journeys", () => {
       .getByRole("button", { name: "Evaluate decision", exact: true })
       .click();
 
-    await expect(page.locator("main").getByRole("status")).toContainText(/\d+%/);
+    await expect(page.locator("main").getByRole("status")).toContainText(
+      /\d+%/,
+    );
     await openRoute(page, "/passport");
     await expect(
       page
