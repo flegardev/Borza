@@ -1,4 +1,14 @@
-# Borza Financial Academy & Trading Simulator
+# Borza Academy
+
+Multilingual financial education with a deterministic trading simulator, built with Next.js and FastAPI.
+
+[Public academy](https://borza-pi.vercel.app) · [Architecture](docs/ARCHITECTURE.md) · [Engineering case study](https://flegardev-portfolio.vercel.app/work/borza) · [FlegarDev portfolio](https://flegardev-portfolio.vercel.app/)
+
+## Project status
+
+The public landing page and account-backed curriculum have separate dependencies. The hosted API needs its existing database connection restored before account workflows can be verified. Simulations use educational scenarios.
+
+Source entry points are organized in `frontend`, `backend`, `content/academy`. See [security reporting](SECURITY.md) for sensitive findings.
 
 A financial literacy platform and market simulator built with Next.js 16, FastAPI, SQLAlchemy, PostgreSQL, and TradingView Lightweight Charts, featuring interactive curriculum modules and classroom tools.
 
